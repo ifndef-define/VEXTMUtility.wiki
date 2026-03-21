@@ -1,1 +1,1 @@
-Welcome to the VEXTMUtility wiki!
+This is the home page
