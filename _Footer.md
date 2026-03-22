@@ -1,3 +1,3 @@
 This is a footer note
 
-Go [here]() if issues
+> Go [here]() if issues
